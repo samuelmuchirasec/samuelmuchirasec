@@ -1,7 +1,8 @@
+
 <p align="center">
   <img
-    src="./Cybersecurity%20Practitioner%20Neon%20SOC%20Banner.png"
-    alt="Samuel Murimi Muchira - Cybersecurity and IT Support"
+    src="https://raw.githubusercontent.com/samuelmuchirasec/sammuchirasec/main/Cybersecurity%20Practitioner%20Neon%20SOC%20Banner.png"
+    alt="Cybersecurity and IT Support Professional Banner"
     width="100%"
   />
 </p>
@@ -34,7 +35,7 @@
 
 I'm an IT Support and Cybersecurity enthusiast passionate about technology, troubleshooting, network security, and protecting digital environments.
 
-My interests span IT infrastructure and cybersecurity, with a focus on providing technical support, maintaining systems, identifying security vulnerabilities, and developing practical security monitoring skills.
+My interests span both IT infrastructure and cybersecurity, with a focus on providing technical support, maintaining systems, identifying security vulnerabilities, and developing practical security monitoring skills.
 
 I enjoy learning through hands-on labs, practical exercises, technical documentation, and personal projects.
 
@@ -50,8 +51,6 @@ I'm continuously developing my skills in:
 - Security Monitoring and Incident Analysis
 
 This GitHub profile showcases my technical projects, cybersecurity labs, IT support exercises, documentation, and continuous learning journey.
-
----
 
 ## 🛠️ Technical Skills
 
@@ -80,7 +79,7 @@ This GitHub profile showcases my technical projects, cybersecurity labs, IT supp
 
 ### 🧰 Tools & Technologies
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
   <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
@@ -102,7 +101,7 @@ This GitHub profile showcases my technical projects, cybersecurity labs, IT supp
 
 ---
 
-## 🚀 Projects & Practical Labs
+## 🚀 Featured Projects & Practical Labs
 
 | Project | Description | Status |
 |---|---|---|
@@ -117,17 +116,17 @@ This GitHub profile showcases my technical projects, cybersecurity labs, IT supp
 
 ## 🎓 Training & Continuous Learning
 
-- Google Cybersecurity Training – Completed.
-- IBM Ethical Hacking Training through Coursera – Ongoing.
+- Google Cybersecurity training – Completed.
+- IBM Ethical Hacking training through Coursera – Ongoing.
 - TryHackMe – Practical cybersecurity exercises.
 - Hack The Box – Hands-on security challenges.
-- Personal IT Support and Cybersecurity Lab Development.
+- Personal IT support and cybersecurity lab development.
 
 ---
 
 ## 🌐 Learning Platforms
 
-<p align="center">
+<p>
   <a href="https://tryhackme.com/">
     <img src="https://img.shields.io/badge/TryHackMe-Platform-red?style=flat-square&logo=tryhackme" alt="TryHackMe"/>
   </a>
@@ -161,7 +160,7 @@ I'm interested in opportunities where I can apply my technical knowledge, develo
 
 I'm always open to connecting with IT professionals, cybersecurity enthusiasts, recruiters, and fellow learners.
 
-<p align="center">
+<p>
   <a href="https://github.com/samuelmuchirasec">
     <img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
@@ -179,3 +178,4 @@ I'm always open to connecting with IT professionals, cybersecurity enthusiasts, 
 <p align="center">
   <sub>© 2026 Samuel Murimi Muchira | IT Support & Cybersecurity</sub>
 </p>
+```
