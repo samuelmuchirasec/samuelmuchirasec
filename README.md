@@ -29,8 +29,17 @@
 
 ## About Me
 
-I am an entry-level cybersecurity practitioner based in Kenya, interested in cybersecurity operations, network security, vulnerability assessment, and web application security.
+IT Support Technician
 
+IT Help Desk Analyst
+
+Junior System Administrator
+
+Junior SOC Analyst
+
+Cybersecurity Analyst
+
+Network Support Technician
 I focus on developing practical technical skills through cybersecurity labs, hands-on exercises, and personal projects.
 
 This GitHub profile serves as a record of my projects, technical documentation, practical exercises, and continuous learning.
