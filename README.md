@@ -94,13 +94,16 @@ This GitHub profile serves as a record of my projects, technical documentation, 
 </p>
 
 ## Career Interests
-
-- SOC Analyst
 - Junior Cybersecurity Analyst
 - Vulnerability Assessment
 - Junior Penetration Tester
 - IT Security Support
-
+-IT Support Technician
+-IT Help Desk Analyst
+-Junior System Administrator
+-Junior SOC Analyst
+-Cybersecurity Analyst
+-Network Support Technician
 ## Contact
 
 <p>
