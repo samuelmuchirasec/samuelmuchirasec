@@ -1,4 +1,3 @@
-```html
 <p align="center">
   <img
     src="./Cybersecurity%20Practitioner%20Neon%20SOC%20Banner.png"
@@ -180,4 +179,3 @@ I'm always open to connecting with IT professionals, cybersecurity enthusiasts, 
 <p align="center">
   <sub>© 2026 Samuel Murimi Muchira | IT Support & Cybersecurity</sub>
 </p>
-```
